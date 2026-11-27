@@ -110,4 +110,4 @@ same verdict and the same receipt on any machine, and no language model judges a
 
 ---
 
-MIT licence: see `LICENSE`.
+Powered by the Konomi architecture, created by Thomas Frumkin. MIT licence: see `LICENSE`.
